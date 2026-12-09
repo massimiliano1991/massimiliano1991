@@ -26,6 +26,7 @@ $ gh search prs --author massimiliano1991 --merged --limit 200 --json repository
    6 piiiico/agent-errata
    2 LibreYOLO/libreyolo
    1 huggingface/accelerate
+   1 schombert/Project-Alice
    1 gosha70/memkernel
    1 PrefectHQ/fastmcp
 ```
@@ -34,7 +35,8 @@ Most of it is in [doobidoo/mcp-memory-service](https://github.com/doobidoo/mcp-m
 the rest in [huggingface/accelerate](https://github.com/huggingface/accelerate),
 [PrefectHQ/fastmcp](https://github.com/PrefectHQ/fastmcp),
 [gosha70/memkernel](https://github.com/gosha70/memkernel),
-[LibreYOLO/libreyolo](https://github.com/LibreYOLO/libreyolo) and
+[LibreYOLO/libreyolo](https://github.com/LibreYOLO/libreyolo),
+[schombert/Project-Alice](https://github.com/schombert/Project-Alice) (a strategy game) and
 [piiiico/agent-errata](https://github.com/piiiico/agent-errata).
 
 **What a maintainer says.** Asked, on 11 November 2026, whether the work had been useful and whether he would put his name to a sentence about it, the maintainer of mcp-memory-service wrote ([the comment](https://github.com/massimiliano1991/the-attempt/issues/2#issuecomment-6802598655)):
